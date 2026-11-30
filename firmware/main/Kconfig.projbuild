@@ -1,0 +1,23 @@
+menu "Estacao de coalhada"
+config CUT_WIFI_PASSWORD
+    string "Senha da rede Wi-Fi (8 a 63 caracteres)"
+    default ""
+config CUT_ADMIN
+    string "Credencial administrativa"
+    default ""
+config CUT_S0
+    int "GPIO S0"
+    default 4
+config CUT_S1
+    int "GPIO S1"
+    default 5
+config CUT_S2
+    int "GPIO S2"
+    default 6
+config CUT_S3
+    int "GPIO S3"
+    default 7
+config CUT_OUT
+    int "GPIO OUT"
+    default 8
+endmenu
