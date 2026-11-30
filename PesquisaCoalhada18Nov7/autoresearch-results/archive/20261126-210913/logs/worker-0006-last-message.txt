@@ -1,0 +1,1 @@
+Iteração 6 finalizada e descartada: a janela de três minutos piorou a métrica para 5,894285714. Guarda passou; métrica mantida em 2,644285714.

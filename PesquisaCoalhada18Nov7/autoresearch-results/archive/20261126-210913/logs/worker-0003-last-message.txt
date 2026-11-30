@@ -1,0 +1,1 @@
+Iteração 3 finalizada e descartada: Ridge com alpha 10 piorou a métrica para 11,144285714. Guarda passou. Métrica mantida: 2,644285714.

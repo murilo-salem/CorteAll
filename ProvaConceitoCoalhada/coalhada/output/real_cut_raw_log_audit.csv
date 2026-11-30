@@ -1,0 +1,16 @@
+scenario,aggregate_points,sheet,time_column,longest_exact_run,complete_exact_blue_match,full_match_blocks,timestamps_plausible,timestamps_consistent_across_matches,recovered_timestamps,max_time_difference_measured_min,raw_start_row
+1,63,log rep1,1,32,False,0,False,False,0,,
+2,63,log rep2,1,63,True,4,True,True,0,0.04000000000000625,95.0
+3,52,log rep3,13,52,True,3,True,True,0,0.029999999999999145,7.0
+4,66,log rep4,19,66,True,2,True,True,3,0.03999999999999915,6.0
+5,58,log rep5,1,58,True,2,True,True,0,0.029999999999999145,292.0
+7,57,log rep10,1,57,True,9,True,True,0,0.029999999999997584,86.0
+8,62,log rep10,1,62,True,8,True,True,0,0.02999999999999914,146.0
+9,56,log rep10,1,56,True,7,True,True,0,0.029999999999997584,209.0
+10,51,log rep10,1,51,True,6,True,True,0,0.029999999999999145,269.0
+11,52,log rep11,1,52,True,4,True,True,0,0.03999999999998849,321.0
+12,61,log rep12,1,61,True,3,True,True,0,0.029999999999999145,374.0
+13,68,log rep13,1,68,True,2,True,True,5,0.04999999999999005,436.0
+14,53,log rep14,1,53,True,1,True,True,0,0.029999999999997584,505.0
+21,40,log rep21,1,12,False,0,False,False,0,,
+22,56,log rep22,1,42,False,0,False,False,0,,

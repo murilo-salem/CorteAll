@@ -1,0 +1,1 @@
+Iteração 16 registrada como descartada. A previsão por analogia histórica passou a trava causal, mas elevou o erro médio de 5,5122 para 48,1222 min; o candidato anterior foi mantido.

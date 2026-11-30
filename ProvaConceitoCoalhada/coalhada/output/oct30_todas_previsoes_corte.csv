@@ -1,0 +1,9 @@
+name,actual_min,predicted_min,absolute_error_min,absolute_error_sec
+log2,15.0,15.0,0.0,0.0
+log3,17.0,17.0,0.0,0.0
+log4,18.0,18.0,0.0,0.0
+log5,17.0,18.0,1.0,60.0
+log7,20.0,20.0,0.0,0.0
+log8,20.0,20.0,0.0,0.0
+log9,16.0,16.0,0.0,0.0
+log10,26.0,26.0,0.0,0.0

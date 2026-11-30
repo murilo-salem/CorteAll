@@ -1,0 +1,1 @@
+Iteração 14 registrada e descartada: prever o tempo restante a partir de prefixos históricos causais elevou a métrica de 5,54 para 57,89. A verificação e o guard passaram.

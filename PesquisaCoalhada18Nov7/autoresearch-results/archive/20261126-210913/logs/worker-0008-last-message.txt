@@ -1,0 +1,1 @@
+Iteração 8 finalizada e descartada: métrica de 2,680000000, com guarda aprovada. Melhor resultado mantido: 2,644285714.

@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /home/murilosalem/.local/bin/codex -c 'model_reasoning_effort="low"' "$@"

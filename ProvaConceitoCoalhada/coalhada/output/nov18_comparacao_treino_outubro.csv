@@ -1,0 +1,55 @@
+modelo,commit,rodada,corte_min,previsto_min,erro_absoluto_min
+Relógio fixo (17 min),67510f4,Rodada 1,45.0,17.0,28.0
+Relógio fixo (17 min),67510f4,Rodada 2,30.0,17.0,13.0
+Relógio fixo (17 min),67510f4,Rodada 3,25.0,17.0,8.0
+Relógio fixo (17 min),67510f4,Rodada 4,25.0,17.0,8.0
+Relógio fixo (17 min),67510f4,Rodada 5,25.0,17.0,8.0
+Relógio fixo (17 min),67510f4,Rodada 6,35.1,17.0,18.1
+Relógio fixo (17 min),67510f4,Rodada 7,30.01,17.0,13.010000000000002
+Relógio fixo (17 min),67510f4,Rodada 8,30.0,17.0,13.0
+Relógio fixo (17 min),67510f4,Rodada 9,30.0,17.0,13.0
+Ridge RGB + razões ópticas,0b56b00,Rodada 1,45.0,24.30927590667722,20.69072409332278
+Ridge RGB + razões ópticas,0b56b00,Rodada 2,30.0,20.275697372718728,9.724302627281272
+Ridge RGB + razões ópticas,0b56b00,Rodada 3,25.0,19.102694733285258,5.897305266714742
+Ridge RGB + razões ópticas,0b56b00,Rodada 4,25.0,18.09765356299864,6.902346437001359
+Ridge RGB + razões ópticas,0b56b00,Rodada 5,25.0,19.157230937591894,5.842769062408106
+Ridge RGB + razões ópticas,0b56b00,Rodada 6,35.1,18.071058631872962,17.02894136812704
+Ridge RGB + razões ópticas,0b56b00,Rodada 7,30.01,17.62384799065461,12.386152009345391
+Ridge RGB + razões ópticas,0b56b00,Rodada 8,30.0,16.891522304016767,13.108477695983233
+Ridge RGB + razões ópticas,0b56b00,Rodada 9,30.0,15.308662248972364,14.691337751027636
+Ridge Blue isolado,bbf677a,Rodada 1,45.0,18.646513264622506,26.353486735377494
+Ridge Blue isolado,bbf677a,Rodada 2,30.0,18.587553499426214,11.412446500573786
+Ridge Blue isolado,bbf677a,Rodada 3,25.0,18.44297893593494,6.5570210640650615
+Ridge Blue isolado,bbf677a,Rodada 4,25.0,18.57562207746104,6.424377922538959
+Ridge Blue isolado,bbf677a,Rodada 5,25.0,18.640059743882148,6.359940256117852
+Ridge Blue isolado,bbf677a,Rodada 6,35.1,18.56289631821109,16.53710368178891
+Ridge Blue isolado,bbf677a,Rodada 7,30.01,18.551973478077404,11.458026521922598
+Ridge Blue isolado,bbf677a,Rodada 8,30.0,18.57468023051374,11.425319769486261
+Ridge Blue isolado,bbf677a,Rodada 9,30.0,18.54251407555958,11.45748592444042
+SVR RGB,19c5dc4,Rodada 1,45.0,18.266126654807223,26.733873345192777
+SVR RGB,19c5dc4,Rodada 2,30.0,18.13258211641589,11.86741788358411
+SVR RGB,19c5dc4,Rodada 3,25.0,18.13802625177088,6.8619737482291185
+SVR RGB,19c5dc4,Rodada 4,25.0,18.138096680642285,6.861903319357715
+SVR RGB,19c5dc4,Rodada 5,25.0,18.137994021068472,6.862005978931528
+SVR RGB,19c5dc4,Rodada 6,35.1,18.138023697557607,16.961976302442395
+SVR RGB,19c5dc4,Rodada 7,30.01,18.138098098124452,11.87190190187555
+SVR RGB,19c5dc4,Rodada 8,30.0,18.138099435807508,11.861900564192492
+SVR RGB,19c5dc4,Rodada 9,30.0,18.138099456441612,11.861900543558388
+Ridge Blue com histórico,3fd1834,Rodada 1,45.0,26.31914558870655,18.68085441129345
+Ridge Blue com histórico,3fd1834,Rodada 2,30.0,26.474065063517877,3.5259349364821233
+Ridge Blue com histórico,3fd1834,Rodada 3,25.0,25.884773723046976,0.8847737230469761
+Ridge Blue com histórico,3fd1834,Rodada 4,25.0,26.7153777734335,1.7153777734334987
+Ridge Blue com histórico,3fd1834,Rodada 5,25.0,27.040291121752674,2.0402911217526736
+Ridge Blue com histórico,3fd1834,Rodada 6,35.1,26.43265457264625,8.667345427353752
+Ridge Blue com histórico,3fd1834,Rodada 7,30.01,26.572781220592155,3.4372187794078464
+Ridge Blue com histórico,3fd1834,Rodada 8,30.0,26.830169388547745,3.169830611452255
+Ridge Blue com histórico,3fd1834,Rodada 9,30.0,27.966506903274997,2.033493096725003
+Pipeline outubro (arredondada),eea5409,Rodada 1,45.0,12.0,33.0
+Pipeline outubro (arredondada),eea5409,Rodada 2,30.0,12.0,18.0
+Pipeline outubro (arredondada),eea5409,Rodada 3,25.0,12.0,13.0
+Pipeline outubro (arredondada),eea5409,Rodada 4,25.0,12.0,13.0
+Pipeline outubro (arredondada),eea5409,Rodada 5,25.0,12.0,13.0
+Pipeline outubro (arredondada),eea5409,Rodada 6,35.1,12.0,23.1
+Pipeline outubro (arredondada),eea5409,Rodada 7,30.01,12.0,18.01
+Pipeline outubro (arredondada),eea5409,Rodada 8,30.0,12.0,18.0
+Pipeline outubro (arredondada),eea5409,Rodada 9,30.0,12.0,18.0

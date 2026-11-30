@@ -1,0 +1,1 @@
+Iteração 9 finalizada. Mistura histórica de 15% piorou a métrica para 11,215714286 e foi descartada. Métrica mantida: 2,644285714. Teste de guarda passou.

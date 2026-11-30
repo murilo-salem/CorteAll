@@ -1,0 +1,1 @@
+Iteração 4 finalizada: reduzir o peso de setembro piorou a métrica para 2,858571429. O controlador descartou a alteração e manteve 2,644285714.

@@ -1,0 +1,1 @@
+A iteração 18 foi descartada: ampliar em 30% o tempo restante previsto não alterou a métrica, que permaneceu em 5.512222222. A verificação e o guard passaram.

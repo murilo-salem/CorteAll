@@ -1,0 +1,1 @@
+Iteração 13 finalizada e descartada. Normalizar a curva Blue pela primeira leitura elevou a métrica de 5,54 para 18,4844 minutos; a versão retida permanece inalterada. O guard passou.

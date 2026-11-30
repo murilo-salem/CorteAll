@@ -1,0 +1,9 @@
+{
+  "command": "python -m unittest tests.test_nov18_guard",
+  "cwd": "/home/murilosalem/Documentos/Novonano/PesquisaCoalhada18Nov",
+  "duration_seconds": 3.223721,
+  "returncode": 0,
+  "stderr": "/usr/lib64/python3.14/xml/etree/ElementTree.py:1311: ResourceWarning: unclosed file <_io.BufferedReader name='/home/murilosalem/Documentos/Novonano/PesquisaCoalhada18Nov/18NovDados/Repeti\u00e7oes 18.11.xlsx'>\n  self._parser.feed(data)\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n.\n----------------------------------------------------------------------\nRan 1 test in 2.111s\n\nOK\n",
+  "stdout": "",
+  "timed_out": false
+}

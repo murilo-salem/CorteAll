@@ -1,0 +1,1 @@
+Reduzi o peso dos dados de setembro para 0,1, mantendo o peso de outubro e a avaliação fixos. A métrica piorou de 5.512222222 para 5.901111111, então a alteração foi descartada. A guarda passou.

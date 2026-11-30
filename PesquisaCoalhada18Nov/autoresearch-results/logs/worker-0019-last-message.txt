@@ -1,0 +1,1 @@
+Ensaio finalizado e descartado. Acrescentar as trajetórias relativas de Red e Green passou a guarda causal, mas aumentou a métrica de 5.5122 para 18.5122 minutos. O controlador manteve a versão anterior.

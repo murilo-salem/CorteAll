@@ -1,0 +1,2 @@
+{"event":"baseline","guard_log":"logs/0000-baseline-guard.json","head":"cbccc8383cb61c7b9d6219286cc36c1d15df04a4","metric":4.906124431,"run_id":"2285f880bd104e05b47926303f71e757","schema_version":1,"seq":0,"time":"2026-11-23T19:25:43Z","verify_log":"logs/0000-baseline-verify.json"}
+{"event":"stopped","head":"cbccc8383cb61c7b9d6219286cc36c1d15df04a4","metric":4.906124431,"reason":"stopped by user","run_id":"2285f880bd104e05b47926303f71e757","schema_version":1,"seq":1,"time":"2026-11-23T19:25:55Z"}

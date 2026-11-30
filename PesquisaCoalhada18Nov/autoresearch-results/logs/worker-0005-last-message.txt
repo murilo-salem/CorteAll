@@ -1,0 +1,1 @@
+Tentativa registrada como descartada: calibração Ridge com previsões leave-one-out de outubro elevou a métrica de 5.54 para 14.317777778. O guard passou, e o controlador manteve o melhor resultado anterior.

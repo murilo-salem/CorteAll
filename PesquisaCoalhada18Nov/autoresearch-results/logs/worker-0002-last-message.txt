@@ -1,0 +1,1 @@
+A hipótese de treinar o Ridge com prefixos históricos progressivos piorou a métrica de **5,54 para 30,07**. A guarda passou; o autoresearch descartou a alteração e manteve a métrica anterior.

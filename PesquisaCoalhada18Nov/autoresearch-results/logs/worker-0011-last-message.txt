@@ -1,0 +1,1 @@
+A hipótese de ajustar o modelo apenas com outubro foi descartada: a métrica subiu de **5,54** para **26,57**. O guard passou. A iteração 11 foi registrada e a versão anterior foi mantida.

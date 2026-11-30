@@ -1,0 +1,1 @@
+Iteração finalizada: a mistura de 10% com a mediana histórica reduziu a métrica de **5.512222222** para **5.484444444**. A verificação e a guarda passaram.

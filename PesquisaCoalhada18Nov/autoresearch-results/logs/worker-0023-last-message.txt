@@ -1,0 +1,1 @@
+Iteração 23 finalizada e descartada: extrapolar os pontos futuros pela tendência recente elevou a métrica de 5.512222222 para 7.706666667. O guard passou.

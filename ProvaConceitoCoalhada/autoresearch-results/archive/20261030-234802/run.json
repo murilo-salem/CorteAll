@@ -1,0 +1,23 @@
+{
+  "background": null,
+  "branch": "main",
+  "created_at": "2026-10-30T23:27:36Z",
+  "goal": "Reduzir abaixo de 40 segundos o MAE do alerta de corte aos 12 minutos, validado por oito ensaios independentes de 30 de outubro",
+  "guard": "python -m unittest tests.test_oct30_evaluation",
+  "max_iterations": null,
+  "metric": {
+    "command": "python -m coalhada.analysis.oct30_evaluation",
+    "direction": "lower",
+    "json_key": null,
+    "name": "mae_corte_min"
+  },
+  "mode": "foreground",
+  "repo": "/home/murilosalem/Documentos/Novonano/ProvaConceitoCoalhada",
+  "run_id": "3ed00f6dd22b4e72a3f4ce8d7450a6ed",
+  "schema_version": 1,
+  "scope": [
+    "coalhada/analysis/oct30_candidate.py"
+  ],
+  "target": 0.666666,
+  "timeout_seconds": 1800
+}

@@ -1,0 +1,1 @@
+Iteração finalizada e descartada pelo controlador: métrica de 27,3586 minutos, contra 2,6443 da configuração mantida. Guard aprovado. Treino com múltiplos prefixos históricos não melhorou o resultado.

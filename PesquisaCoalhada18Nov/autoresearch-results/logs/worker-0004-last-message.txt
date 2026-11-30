@@ -1,0 +1,1 @@
+Testei `Ridge(alpha=1.0)`. A métrica foi **7,3733**, acima dos **5,54** atuais, então a alteração foi descartada. O guard passou e a iteração 4 foi registrada.

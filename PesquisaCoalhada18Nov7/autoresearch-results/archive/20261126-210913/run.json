@@ -1,0 +1,27 @@
+{
+  "background": {
+    "codex_bin": "/home/murilosalem/Documentos/Novonano/autoresearch-tools/codex-sol-low",
+    "execution_policy": "danger-full-access",
+    "model": "gpt-6.1-sol"
+  },
+  "branch": "autoresearch-nov18-sem-1-6",
+  "created_at": "2026-11-26T20:41:20Z",
+  "goal": "Melhorar a previsao causal e alarme nas sete rodadas 2, 3, 4, 5, 7, 8 e 9 de 18 de novembro, excluindo inteiramente as series 1 e 6. Atualizar previsao a cada 15 segundos a partir de 4 minutos e usar somente leituras disponiveis ate aquele instante; alarme dispara quando o tempo previsto e atingido. Treinar apenas com dados anteriores de outubro e setembro. Nunca usar rotulos de novembro no treino, nem codificar os cortes dos testes ou acessar leituras futuras. A verificacao penaliza com 60 minutos cada alarme ausente ate o corte. O resultado e exploratorio, pois as sete rodadas orientam a busca, e requer validacao independente.",
+  "guard": "python -m unittest tests.test_nov18_guard",
+  "max_iterations": null,
+  "metric": {
+    "command": "python -m coalhada.analysis.nov18_evaluation",
+    "direction": "lower",
+    "json_key": null,
+    "name": "erro_alarme_penalizado_min"
+  },
+  "mode": "background",
+  "repo": "/home/murilosalem/Documentos/Novonano/PesquisaCoalhada18Nov7",
+  "run_id": "47e881def0284501a824591368acd947",
+  "schema_version": 1,
+  "scope": [
+    "coalhada/analysis/nov18_candidate.py"
+  ],
+  "target": 0.125,
+  "timeout_seconds": 1800
+}

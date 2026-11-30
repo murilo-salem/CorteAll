@@ -1,0 +1,27 @@
+{
+  "background": {
+    "codex_bin": "/home/murilosalem/.codex/packages/standalone/releases/0.167.0-x86_64-unknown-linux-musl/bin/codex",
+    "execution_policy": "danger-full-access",
+    "model": "gpt-6-luna"
+  },
+  "branch": "autoresearch-nov18",
+  "created_at": "2026-11-23T19:27:11Z",
+  "goal": "Otimizar previsao causal e momento de alarme para todas as nove rodadas de 18 de novembro. A previsao e atualizada a cada 15 segundos a partir de 4 minutos e pode usar apenas o prefixo disponivel no instante; alarme ocorre quando o tempo previsto for atingido. Treinar somente com dados anteriores de outubro e setembro. Jamais usar rotulos de novembro ou leituras futuras na predicao nem codificar os cortes de teste. A avaliacao aplica penalidade fixa de 60 minutos se o alarme nao ocorrer ate o corte. As rodadas de novembro sao usadas para escolha exploratoria, portanto exige validacao independente.",
+  "guard": "python -m unittest tests.test_nov18_guard",
+  "max_iterations": null,
+  "metric": {
+    "command": "python -m coalhada.analysis.nov18_evaluation",
+    "direction": "lower",
+    "json_key": null,
+    "name": "erro_alarme_penalizado_min"
+  },
+  "mode": "background",
+  "repo": "/home/murilosalem/Documentos/Novonano/PesquisaCoalhada18Nov",
+  "run_id": "ead67b1499b3485fbb7e8f68f0461884",
+  "schema_version": 1,
+  "scope": [
+    "coalhada/analysis/nov18_candidate.py"
+  ],
+  "target": 0.125,
+  "timeout_seconds": 1800
+}

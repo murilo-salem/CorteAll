@@ -1,0 +1,16 @@
+outer_scenario,candidate,policy,inner_mae_min
+1,ridge_aug_amplitude,freeze_15,0.9098100171164839
+2,ridge_aug_time_scale,freeze_15,0.9720039561709832
+3,ridge_aug_amplitude,freeze_15,0.9209615541004611
+4,ridge_aug_time_scale,freeze_15,0.961325328889148
+5,ridge_aug_time_scale,freeze_15,0.9731324447115467
+7,ridge_aug_time_scale,freeze_15,0.892521959992325
+8,ridge_aug_time_scale,freeze_15,1.1823786983520335
+9,ridge_aug_time_scale,freeze_12.5,1.3506866488069456
+10,ridge_aug_dropout,freeze_15,1.2883838523462718
+11,ridge_optical_a0.1,freeze_15,1.0925910647472592
+12,ridge_optical_a1,freeze_15,1.3013210708923872
+13,ridge_aug_time_scale,freeze_12.5,1.4323437174504092
+14,ridge_base_a0.1,freeze_12.5,1.2384911778294896
+21,ridge_base_a0.1,freeze_15,1.124601453994434
+22,ridge_aug_time_scale,freeze_15,0.9317255980177774

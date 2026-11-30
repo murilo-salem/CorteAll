@@ -1,0 +1,9 @@
+{
+  "command": "python -m unittest tests.test_nov18_guard",
+  "cwd": "/home/murilosalem/Documentos/Novonano/PesquisaCoalhada18Nov7",
+  "duration_seconds": 4.248854,
+  "returncode": 0,
+  "stderr": ".\n----------------------------------------------------------------------\nRan 1 test in 2.038s\n\nOK\n",
+  "stdout": "",
+  "timed_out": false
+}

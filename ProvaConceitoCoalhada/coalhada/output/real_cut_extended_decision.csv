@@ -1,0 +1,2 @@
+deployment_candidate,best_individual_candidate_exploratory,extended_selector_accepted,extended_nested_mae_min,incumbent_mae_min,extended_max_error_min,incumbent_max_error_min
+ridge_w5_a1,hazard,False,1.9460348898736402,1.1889088187992773,9.25,3.207651248628352

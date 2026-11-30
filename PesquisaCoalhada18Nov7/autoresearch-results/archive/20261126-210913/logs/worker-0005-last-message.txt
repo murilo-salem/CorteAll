@@ -1,0 +1,1 @@
+Iteração 5 finalizada e descartada: peso de setembro em 0,4 piorou a métrica para 11,144285714. Guarda passou. Melhor métrica preservada: 2,644285714.

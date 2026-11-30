@@ -1,0 +1,1 @@
+Ensaio registrado e descartado: aumentar o peso de setembro de 0,2 para 0,5 elevou a métrica de 5,512222222 para 12,04. O guard passou; a versão anterior foi mantida.

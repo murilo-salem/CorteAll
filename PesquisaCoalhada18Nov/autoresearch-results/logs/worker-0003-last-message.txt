@@ -1,0 +1,1 @@
+Iteração 3 finalizada e descartada: as features causais de inclinação de um minuto e aceleração elevaram a métrica de **5,54** para **22,5956**. O guard causal passou.

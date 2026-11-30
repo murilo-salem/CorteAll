@@ -1,0 +1,1 @@
+Iteração finalizada e descartada pelo controlador: janela de cinco minutos piorou a métrica de 2,6443 para 3,6800. Teste de guarda aprovado; baseline mantido.

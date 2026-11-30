@@ -1,0 +1,73 @@
+sheet,column,source_class,used_as_independent_signal
+Agregado de dados,Cenario,identificador ou tempo,False
+Agregado de dados,t(min),identificador ou tempo,False
+Agregado de dados,1. Blue,Blue bruto,True
+Agregado de dados,1. d(B)/d(T) (1),derivado de Blue,False
+Agregado de dados,2. Blue,Blue bruto,True
+Agregado de dados,2. d(B)/d(T),derivado de Blue,False
+Agregado de dados,3. Blue,Blue bruto,True
+Agregado de dados,3. d(B)/d(T),derivado de Blue,False
+Agregado de dados,4. Blue,Blue bruto,True
+Agregado de dados,4. d(B)/d(T),derivado de Blue,False
+Agregado de dados,5. Blue,Blue bruto,True
+Agregado de dados,5. d(B)/d(T),derivado de Blue,False
+Agregado de dados,7. Blue,Blue bruto,True
+Agregado de dados,7. d(B)/d(T),derivado de Blue,False
+Agregado de dados,8. Blue,Blue bruto,True
+Agregado de dados,8. d(B)/d(T),derivado de Blue,False
+Agregado de dados,9. Blue,Blue bruto,True
+Agregado de dados,9. d(B)/d(T),derivado de Blue,False
+Agregado de dados,10. Blue,Blue bruto,True
+Agregado de dados,10. d(B)/d(T),derivado de Blue,False
+Agregado de dados,11. Blue,Blue bruto,True
+Agregado de dados,11. d(B)/d(T),derivado de Blue,False
+Agregado de dados,12. Blue,Blue bruto,True
+Agregado de dados,12. d(B)/d(T),derivado de Blue,False
+Agregado de dados,13. Blue,Blue bruto,True
+Agregado de dados,13. d(B)/d(T),derivado de Blue,False
+Agregado de dados,14. Blue,Blue bruto,True
+Agregado de dados,14. d(B)/d(T),derivado de Blue,False
+Agregado de dados,21. Blue,Blue bruto,True
+Agregado de dados,21. d(B)/d(T),derivado de Blue,False
+Agregado de dados,22. Blue,Blue bruto,True
+Agregado de dados,22. d(B)/d(T),derivado de Blue,False
+Normalizacao de dados,t(min),identificador ou tempo,False
+Normalizacao de dados,1. Blue,cópia de Blue,False
+Normalizacao de dados,1. B(t)-B(0),derivado de Blue,False
+Normalizacao de dados,1. Norm,derivado de Blue,False
+Normalizacao de dados,2. Blue,cópia de Blue,False
+Normalizacao de dados,2. B(t)-B(0),derivado de Blue,False
+Normalizacao de dados,2. Norm,derivado de Blue,False
+Normalizacao de dados,3. Blue,cópia de Blue,False
+Normalizacao de dados,3. B(t)-B(0),derivado de Blue,False
+Normalizacao de dados,3. Norm,derivado de Blue,False
+Normalizacao de dados,4. Blue,cópia de Blue,False
+Normalizacao de dados,4. B(t)-B(0),derivado de Blue,False
+Normalizacao de dados,4. Norm,derivado de Blue,False
+Normalizacao de dados,5. Blue,cópia de Blue,False
+Normalizacao de dados,5. B(t)-B(0),derivado de Blue,False
+Normalizacao de dados,5. Norm,derivado de Blue,False
+Normalizacao de dados,7. Blue,cópia de Blue,False
+Normalizacao de dados,7. B(t)-B(0),derivado de Blue,False
+Normalizacao de dados,7. Norm,derivado de Blue,False
+Normalizacao de dados,8. Blue,cópia de Blue,False
+Normalizacao de dados,8. B(t)-B(0),derivado de Blue,False
+Normalizacao de dados,8. Norm,derivado de Blue,False
+Normalizacao de dados,9. Blue,cópia de Blue,False
+Normalizacao de dados,9. B(t)-B(0),derivado de Blue,False
+Normalizacao de dados,9. Norm,derivado de Blue,False
+Normalizacao de dados,10. Blue,cópia de Blue,False
+Normalizacao de dados,10. B(t)-B(0),derivado de Blue,False
+Normalizacao de dados,10. Norm,derivado de Blue,False
+Normalizacao de dados,11. Blue,cópia de Blue,False
+Normalizacao de dados,11. B(t)-B(0),derivado de Blue,False
+Normalizacao de dados,11. Norm,derivado de Blue,False
+Normalizacao de dados,12. Blue,cópia de Blue,False
+Normalizacao de dados,12. B(t)-B(0),derivado de Blue,False
+Normalizacao de dados,12. Norm,derivado de Blue,False
+Normalizacao de dados,13. Blue,cópia de Blue,False
+Normalizacao de dados,13. B(t)-B(0),derivado de Blue,False
+Normalizacao de dados,13. Norm,derivado de Blue,False
+Normalizacao de dados,14. Blue,cópia de Blue,False
+Normalizacao de dados,14. B(t)-B(0),derivado de Blue,False
+Normalizacao de dados,14. Norm,derivado de Blue,False

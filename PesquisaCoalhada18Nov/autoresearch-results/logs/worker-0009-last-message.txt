@@ -1,0 +1,1 @@
+A iteração 9 foi registrada e descartada: Ridge com `alpha=10` marcou **12,1233 min**, acima dos **5,54 min** retidos. O guard passou.

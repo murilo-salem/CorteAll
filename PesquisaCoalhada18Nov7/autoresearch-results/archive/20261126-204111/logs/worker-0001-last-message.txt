@@ -1,0 +1,1 @@
+Experimento registrado e descartado: aumentar o peso da mediana histórica para 20% elevou a métrica de **2,644285714** para **11,18**. A verificação de proteção passou. O controlador manteve a versão anterior e encerrou esta iteração.

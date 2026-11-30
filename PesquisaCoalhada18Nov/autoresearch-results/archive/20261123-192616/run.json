@@ -1,0 +1,27 @@
+{
+  "background": {
+    "codex_bin": "/home/murilosalem/.codex/packages/standalone/releases/0.167.0-x86_64-unknown-linux-musl/bin/codex",
+    "execution_policy": "danger-full-access",
+    "model": "gpt-6-luna"
+  },
+  "branch": "autoresearch-nov18",
+  "created_at": "2026-11-23T19:25:43Z",
+  "goal": "Reduzir o MAE sem arredondamento nos nove ensaios de 18 de novembro, prevendo o corte aos 12 minutos, treinando apenas com outubro e hist\u00f3ricos de setembro; nunca usar r\u00f3tulos de novembro no treinamento ou em regras codificadas, nem acessar dados ap\u00f3s 12 minutos durante a previs\u00e3o. Tratar o resultado como explorat\u00f3rio sujeito a sobreajuste e preservar todas as nove rodadas.",
+  "guard": "python -m unittest tests.test_nov18_guard",
+  "max_iterations": null,
+  "metric": {
+    "command": "python -m coalhada.analysis.nov18_evaluation",
+    "direction": "lower",
+    "json_key": null,
+    "name": "mae_nov18_min"
+  },
+  "mode": "background",
+  "repo": "/home/murilosalem/Documentos/Novonano/PesquisaCoalhada18Nov",
+  "run_id": "2285f880bd104e05b47926303f71e757",
+  "schema_version": 1,
+  "scope": [
+    "coalhada/analysis/nov18_candidate.py"
+  ],
+  "target": 0.125,
+  "timeout_seconds": 1800
+}

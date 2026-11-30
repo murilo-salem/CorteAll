@@ -1,0 +1,1 @@
+Iteração 20 registrada e descartada: reduzir o alpha do Ridge de 5 para 4 elevou a métrica de 5.512222222 para 5.623333333. O guard passou; a configuração retida permanece inalterada.

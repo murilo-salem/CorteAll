@@ -1,0 +1,1 @@
+Tentativa finalizada: curvatura causal piorou a métrica para 7,18 minutos. Guarda passou; melhor métrica anterior: 2,644285714.

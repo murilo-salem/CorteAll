@@ -1,0 +1,9 @@
+{
+  "command": "python -m unittest tests.test_sep09_evaluation",
+  "cwd": "/home/murilosalem/Documentos/Novonano/ProvaConceitoCoalhada",
+  "duration_seconds": 3.936205,
+  "returncode": 0,
+  "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 1.723s\n\nOK\n",
+  "stdout": "",
+  "timed_out": false
+}

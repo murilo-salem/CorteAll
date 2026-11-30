@@ -1,0 +1,1 @@
+Iteração 2 finalizada e descartada: reduzir a regularização piorou a métrica para 4,537142857. Guarda passou. Métrica mantida: 2,644285714.

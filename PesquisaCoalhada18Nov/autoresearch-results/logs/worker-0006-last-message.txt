@@ -1,0 +1,1 @@
+A iteração 6 testou `Ridge(alpha=20.0)`. A métrica piorou de **5.54** para **12.1511**, então o autoresearch descartou a alteração e manteve a configuração anterior. A guarda passou; a avaliação produziu um escalar válido.

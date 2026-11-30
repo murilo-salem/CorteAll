@@ -1,0 +1,9 @@
+{
+  "command": "python -m coalhada.analysis.sep09_evaluation",
+  "cwd": "/home/murilosalem/Documentos/Novonano/ProvaConceitoCoalhada",
+  "duration_seconds": 3.685507,
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "2.197545219\n",
+  "timed_out": false
+}

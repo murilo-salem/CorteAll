@@ -1,0 +1,1 @@
+A margem aditiva de 0,5 minuto piorou a métrica de 5,5122 para 11,9844; a alteração foi descartada. O guard passou. A iteração 21 foi registrada como `discard`.

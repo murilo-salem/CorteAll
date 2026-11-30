@@ -1,0 +1,1 @@
+Iteração 7 finalizada e descartada: janela de um minuto elevou o erro para 12,572857143. Guarda passou. Métrica mantida: 2,644285714.

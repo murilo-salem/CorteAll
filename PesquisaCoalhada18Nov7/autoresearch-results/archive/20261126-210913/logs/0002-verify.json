@@ -1,0 +1,9 @@
+{
+  "command": "python -m coalhada.analysis.nov18_evaluation",
+  "cwd": "/home/murilosalem/Documentos/Novonano/PesquisaCoalhada18Nov7",
+  "duration_seconds": 3.848916,
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "4.537142857\n",
+  "timed_out": false
+}

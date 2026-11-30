@@ -1,0 +1,1 @@
+Iteração 10 registrada como descartada. O teste com Huber marcou 12,2067 min, acima da métrica mantida de 5,54 min. O guard passou; o candidato mantido foi preservado.

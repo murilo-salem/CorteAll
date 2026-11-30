@@ -1,0 +1,1 @@
+Iteração registrada como **keep**. Acrescentei o horizonte observado, o valor relativo mais recente e a inclinação recente ao vetor do Ridge. A métrica caiu de **24.401111111** para **5.54**; o guard passou.

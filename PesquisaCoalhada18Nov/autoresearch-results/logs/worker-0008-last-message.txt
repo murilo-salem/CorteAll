@@ -1,0 +1,1 @@
+Experimento 8 finalizado e descartado. A margem de 15 segundos elevou a métrica de 5,54 para 12,1233 minutos; o candidato foi revertido automaticamente.

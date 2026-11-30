@@ -1,0 +1,2 @@
+evaluation_complete,selector_accepted,selector_mae_min,selector_max_error_min,incumbent_mae_min,incumbent_max_error_min,recommended
+True,False,1.2195601255983397,2.685510624266154,1.1329742103664449,2.642556872096783,legacy_ridge_all + freeze_15
